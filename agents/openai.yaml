@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam2 Skill"
+  short_description: "Turn review notes into compact study cards."
+  default_prompt: "Use $exam2-skill to create last-minute study cards from these notes:"

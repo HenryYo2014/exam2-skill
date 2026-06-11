@@ -1,0 +1,6 @@
+.DS_Store
+.Rhistory
+*.tmp
+*.temp
+__pycache__/
+*.py[cod]
